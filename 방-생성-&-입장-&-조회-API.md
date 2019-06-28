@@ -1,5 +1,5 @@
 ## Create Room
-- End point: POST /api/v1/register/room
+- **End point: POST /api/v1/register/room**
 - Request header
 
 | key | value |
@@ -34,7 +34,7 @@
 ```
 
 ## Join Room
-- End point: GET /api/v1/join/room/{id}
+- **End point: GET /api/v1/join/room/{id}**
 - Request header
 
 | key | value |
@@ -60,7 +60,7 @@
 ```
 
 ## Retrieve Room Detail
-- End point: GET /api/v1/room/{id}
+- **End point: GET /api/v1/room/{id}**
 - Request header
 
 | key | value |
@@ -86,7 +86,7 @@
 ```
 
 ## Retrieve Room List
-- End point: GET /api/v1/room/list
+- **End point: GET /api/v1/room/list**
 - Request header
 
 | key | value |
@@ -125,7 +125,7 @@
 ```
 
 ## Matching Start
-- End point: POST /api/v1/matching
+- **End point: POST /api/v1/matching**
 - Request header
 
 | key | value |
