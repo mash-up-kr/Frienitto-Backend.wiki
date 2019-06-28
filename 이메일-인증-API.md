@@ -24,7 +24,7 @@
 - Request body
 ```json
 {
-  "receiver_info": "frienitto@gmail.com"
+  "receiver_info": "frienitto@gmail.com",
   "type": "EMAIL",
   "code": "1293AS3"
 }
