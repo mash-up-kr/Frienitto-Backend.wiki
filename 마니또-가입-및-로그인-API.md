@@ -1,6 +1,6 @@
 ## Sign Up
 
-- End point: POST /api/v1/register/user
+- **End point: POST /api/v1/register/user**
 - Request body
 ```json
 {
@@ -32,7 +32,7 @@
 ```
 
 ## Sign In
-- End point: POST /api/v1/login
+- **End point: POST /api/v1/login**
 - Request body
 ```json
 {
