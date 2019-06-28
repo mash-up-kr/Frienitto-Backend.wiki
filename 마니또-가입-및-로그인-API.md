@@ -1,6 +1,12 @@
 ## Sign Up
 
 - **End point: POST /api/v1/register/user**
+- Request header
+
+| key | value |
+|:---:|:-----:|
+| X-Register-Token | dalsji9123 |
+
 - Request body
 ```json
 {
