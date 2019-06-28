@@ -17,6 +17,7 @@
     "msg": "인증 코드가 발송되었습니다."
   }
 }
+```
 
 ## Auth Code
 - **End point: POST /api/v1/verify/code**
