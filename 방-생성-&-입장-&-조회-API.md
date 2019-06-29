@@ -27,7 +27,7 @@
       "title": "망나니들 모임",
       "expires_date": "2020-01-01",
       "url": "",
-      "participant": []
+      "participant": [{"id": 1, "username": "한태웅", "image_code": 1}]
     }
   }
 }
