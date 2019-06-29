@@ -23,7 +23,6 @@
 - Response body
 ```json
 {
-  "result" :{
     "code": 201,
     "msg": "가입 완료",
     "data": {
@@ -32,7 +31,6 @@
       "image_code": 1,
       "email": "frienitto@gmail.com"
     }
-  }
 }
 ```
 
@@ -50,13 +48,11 @@
 - Response body
 ```json
 {
-  "result": {
     "code": "200",
     "msg": "로그인 성공",
     "data": {
       "token": "askdnfoas39203ejransoi9qwf",
       "token_expires_date": "2021-01-01"
     }
-  }
 }
 ```
