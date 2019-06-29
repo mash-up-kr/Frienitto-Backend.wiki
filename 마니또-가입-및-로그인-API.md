@@ -1,6 +1,6 @@
 ## Sign Up
 
-- **End point: POST /api/v1/register/user**
+- **End point: POST /api/v1/sign-up
 - Request header
 
 | key | value |
@@ -34,7 +34,7 @@
 ```
 
 ## Sign In
-- **End point: POST /api/v1/login**
+- **End point: POST /api/v1/sign-in**
 - Request body
 ```json
 {
