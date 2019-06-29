@@ -12,10 +12,8 @@
 - Request body
 ```json
 {
-  "result": {
     "code": 202,
     "msg": "인증 코드가 발송되었습니다."
-  }
 }
 ```
 
@@ -34,10 +32,9 @@
 - Response body
 ```json
 {
-  "result": {
     "code": 200,
     "msg": "인증 성공",
-    "result": {
+    "data": {
       "register_token": "1203kdajfasdf"
     }
 }
