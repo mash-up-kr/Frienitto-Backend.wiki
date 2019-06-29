@@ -13,7 +13,8 @@
   "username": "휴벗",
   "description": "망나니",
   "image_code": 1,
-  "email": "frienitto@gmail.com"
+  "email": "frienitto@gmail.com",
+  "password": "skadjfas"
 }
 ```
 > image_code : 프로필 이미지에 매핑 될 코드
