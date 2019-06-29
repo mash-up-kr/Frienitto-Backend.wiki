@@ -19,7 +19,6 @@
 - Request body
 ```json
 {
-  "result": {
     "code": 201,
     "msg": "방 생성 성공",
     "data": {
@@ -29,7 +28,6 @@
       "url": "",
       "participant": [{"id": 1, "username": "한태웅", "image_code": 1}]
     }
-  }
 }
 ```
 
@@ -45,7 +43,6 @@
 - Response body
 ```json
 {
-  "result": {
     "code": 200,
     "msg": "방 입장 성공",
     "data": {
@@ -55,7 +52,6 @@
       "url": "",
       "participant": []
     }
-  }
 }
 ```
 
@@ -71,7 +67,6 @@
 - Request body
 ```json
 {
-  "result": {
     "code": 200,
     "msg": "조회 성공",
     "data": {
@@ -81,7 +76,6 @@
       "url": "",
       "participant": []
     }
-  }
 }
 ```
 
@@ -105,7 +99,6 @@
 - Request body
 ```json
 {
-  "result": {
     "code": 200,
     "msg": "조회 성공",
     "data": [
@@ -120,7 +113,6 @@
         "expires_date": "2020-01-01"
       }
     ]
-  }
 }
 ```
 
@@ -143,7 +135,6 @@
 - Response body
 ```
 {
-  "result": {
     "code": 200,
     "msg": "매칭 성공",
     "data": {
@@ -175,6 +166,5 @@
         }
       ]
     }
-  }
 }
 ```
