@@ -28,7 +28,6 @@
     "msg": "가입 완료",
     "data": {
       "username": "휴벗",
-      "nickname": "닉넴 휴벗",
       "description": "망나니",
       "image_code": 1,
       "email": "frienitto@gmail.com"
