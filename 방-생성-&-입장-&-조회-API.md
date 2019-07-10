@@ -128,6 +128,7 @@
 ```json
 {
   "room_id": 1,
+  "type": "USER",
   "participant_id": [1, 2, 3, 4]
 }
 ```
