@@ -24,6 +24,7 @@
     "data": {
       "id": 1,
       "title": "망나니들 모임",
+      "status": "CREATED",
       "expires_date": "2020-01-01"
     }
 }
@@ -54,6 +55,7 @@
     "data": {
       "id": 1,
       "title": "망나니들 모임",
+      "status": "CREATED",
       "expires_date": "2020-01-01"
     }
 }
@@ -76,6 +78,7 @@
     "data": {
       "id": 1,
       "title": "망나니들 모임",
+      "status": "CREATED",
       "expires_date": "2020-01-01",
       "participant": []
     }
@@ -108,11 +111,13 @@
       {
         "id": 1,
         "title": "망나니들 방",
+        "status": "CREATED",
         "expires_date": "2020-01-01"
       },
       {
         "id": 2,
         "title": "프렌또 방",
+        "status": "CREATED",
         "expires_date": "2020-01-01"
       }
     ]
@@ -143,6 +148,7 @@
     "msg": "매칭 성공",
     "data": {
       "room_id": 1,
+      "room_status: "MATCHED",
       "missions": [
         {
           "id": 1,
