@@ -31,12 +31,19 @@
 ```
 
 ## Join Room
-- **End point: GET /api/v1/join/room/{id}**
+- **End point: PATCH /api/v1/join/room**
 - Request header
 
 | key | value |
 |:---:|:-----:|
 | X-Authorization | askdnfoas39203ejransoi9qwf |
+
+- Request body
+```json
+{
+    "title": "나다 애미야"
+}
+```
 
 - Http status code: 200
 - Response body
