@@ -41,7 +41,8 @@
 - Request body
 ```json
 {
-    "title": "나다 애미야"
+    "title": "나다 애미야",
+    "code: "124"
 }
 ```
 
