@@ -24,9 +24,7 @@
     "data": {
       "id": 1,
       "title": "망나니들 모임",
-      "expires_date": "2020-01-01",
-      "url": "",
-      "participants": [{"id": 1, "username": "한태웅", "image_code": 1}]
+      "expires_date": "2020-01-01"
     }
 }
 ```
@@ -48,9 +46,7 @@
     "data": {
       "id": 1,
       "title": "망나니들 모임",
-      "expires_date": "2020-01-01",
-      "url": "",
-      "participant": []
+      "expires_date": "2020-01-01"
     }
 }
 ```
