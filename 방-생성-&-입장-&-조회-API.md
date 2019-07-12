@@ -132,8 +132,7 @@
 {
   "room_id": 1,
   "owner_id": 2,
-  "type": "USER",
-  "participant_id": [1, 2, 3, 4]
+  "type": "USER"
 }
 ```
 
