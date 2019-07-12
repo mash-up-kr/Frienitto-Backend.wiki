@@ -24,8 +24,7 @@
     "data": {
       "id": 1,
       "title": "망나니들 모임",
-      "expires_date": "2020-01-01",
-      "url": ""
+      "expires_date": "2020-01-01"
     }
 }
 ```
@@ -55,8 +54,7 @@
     "data": {
       "id": 1,
       "title": "망나니들 모임",
-      "expires_date": "2020-01-01",
-      "url": ""
+      "expires_date": "2020-01-01"
     }
 }
 ```
@@ -79,7 +77,6 @@
       "id": 1,
       "title": "망나니들 모임",
       "expires_date": "2020-01-01",
-      "url": "",
       "participant": []
     }
 }
