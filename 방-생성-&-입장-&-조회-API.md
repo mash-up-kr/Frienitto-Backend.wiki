@@ -9,7 +9,7 @@
 - Request body
 ```json
 {
-  "name": "망나니들 모임",
+  "title": "망나니들 모임",
   "code": "dkaf931",
   "expires_date": "2020-01-01"
 }
