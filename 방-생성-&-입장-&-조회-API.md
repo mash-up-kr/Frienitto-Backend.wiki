@@ -31,7 +31,7 @@
 ```
 
 ## Join Room
-- **End point: PATCH /api/v1/join/room**
+- **End point: POST /api/v1/join/room**
 - Request header
 
 | key | value |
