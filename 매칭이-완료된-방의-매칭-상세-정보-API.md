@@ -13,7 +13,6 @@
     "code": 200,
     "msg": "매칭 성공",
     "data": {
-      "room_id": 1,
       "missions": [
         {
           "id": 1,
