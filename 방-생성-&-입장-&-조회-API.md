@@ -80,7 +80,7 @@
       "title": "망나니들 모임",
       "status": "CREATED",
       "expires_date": "2020-01-01",
-      "participant": []
+      "participants": []
     }
 }
 ```
