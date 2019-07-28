@@ -16,7 +16,7 @@
 ```
 
 - Http status code: 201
-- Request body
+- Response body
 ```json
 {
     "code": 201,
@@ -70,7 +70,7 @@
 | X-Authorization | askdnfoas39203ejransoi9qwf |
 
 - Http status code: 200
-- Request body
+- Response body
 ```json
 {
     "code": 200,
@@ -102,7 +102,7 @@
 | param3 | value3 | ... |
 
 - Http status code: 200
-- Request body
+- Response body
 ```json
 {
     "code": 200,
